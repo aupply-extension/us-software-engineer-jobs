@@ -2,13 +2,13 @@
 
 Verified full-time software openings in the US with direct employer application links. Updated daily from the same verified feed powering [Aupply Jobs](https://www.aupply.com/jobs/us/entry-level-software-engineer-jobs?ref=github).
 
-> **Snapshot as of Dec 2, 6:24 AM ET** | **153** entry-level roles | **60** verified postings in the last 24 hours
+> **Snapshot as of Dec 2, 6:49 AM ET** | **161** entry-level roles | **60** verified postings in the last 24 hours
 
 Browse with city, work-mode, and experience filters, match roles to your resume, or use [Aupply Auto-fill](https://www.aupply.com/autofill?ref=github) to fill employer application forms faster at **[aupply.com/jobs/us/entry-level-software-engineer-jobs](https://www.aupply.com/jobs/us/entry-level-software-engineer-jobs?ref=github)**.
 
 ## Quick Navigation
 
-- [Entry-Level & New Grad Software Engineer Roles (153)](#entry-level-new-grad-software-engineer-roles)
+- [Entry-Level & New Grad Software Engineer Roles (161)](#entry-level-new-grad-software-engineer-roles)
 - [Posted in the Last 24 Hours (60)](#posted-in-the-last-24-hours)
 - [Other Recent Software Engineering Openings (Last 14 Days) (394)](#other-recent-software-engineering-openings-last-14-days)
 - [How to Contribute or Report a Closed Job](#how-to-contribute-or-report-a-closed-job)
@@ -24,8 +24,8 @@ Browse with city, work-mode, and experience filters, match roles to your resume,
 
 | Company | Role | Location | Mode | Level | Age | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **SpaceX** | GNC Software Engineer (Starship) | Starbase, TX | - | 1+ yrs (Entry-level) | 9h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002) |
-| **SpaceX** | Software Engineer, Ads Serving | Palo Alto, CA | - | 2+ yrs (Entry-level) | 10h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002) |
+| **SpaceX** | GNC Software Engineer (Starship) | Starbase, TX | - | 1+ yrs (Entry-level) | 10h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002) |
+| **SpaceX** | Software Engineer, Ads Serving | Palo Alto, CA | - | 2+ yrs (Entry-level) | 11h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002) |
 | **Twilio** | Software Engineer Platform Access L3 | Remote - US | Remote | Entry-level | 15h | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8419044) |
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA United States | - | New Grad | 17h | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
 | **SpaceX** | Software Engineer, Infrastructure | Palo Alto, CA | - | 2+ yrs (Entry-level) | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8966709002?gh_jid=8966709002) |
@@ -50,11 +50,19 @@ Browse with city, work-mode, and experience filters, match roles to your resume,
 | **SpaceX** | Software Engineer, High Performance Computing (Starlink) | Redmond, WA | - | 2+ yrs (Entry-level) | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) |
 | **SpaceX** | Software Engineer, Beam Planning (Starlink) | Palo Alto, CA | - | 2+ yrs (Entry-level) | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002) |
 | **SpaceX** | Network Software Integration Engineer (Starlink) | Redmond, WA | - | 2+ yrs (Entry-level) | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002) |
+| **Scout AI** | Software Engineer, Core Systems (New Grad, 2027) | Sunnyvale, California , United States | On-site | New Grad | 6d | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897) |
+| **Scout AI** | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) | Sunnyvale, California , United States | On-site | New Grad | 6d | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) |
+| **Cisco Systems, Inc.** | Software Engineer | USA-RESEARCH TRIANGLE PARK, United States of America | - | 2+ yrs (Entry-level) | 6d | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Software-Engineer_2030715) |
 | **SpaceX** | Software Engineer, Flight Software (Starship) | Starbase, TX | - | 2+ yrs (Entry-level) | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002) |
 | **SpaceX** | FPGA Engineer (Raptor) | Hawthorne, CA | - | 2+ yrs (Entry-level) | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8963020002?gh_jid=8963020002) |
 | **SpaceX** | Propulsion Engineer (Raptor Components) | Hawthorne, CA | - | 1+ yrs (Entry-level) | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8961642002?gh_jid=8961642002) |
 | **SpaceX** | Data Engineer, Application Software | Bastrop, TX | - | 1+ yrs (Entry-level) | 6d | [Apply](https://boards.greenhouse.io/spacex/jobs/8957969002?gh_jid=8957969002) |
 | **Avery Dennison** | Reliability Engineer | Peachtree City, GA, United States | On-site | Entry-level | 6d | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000163740399) |
+| **TCC Toyota Motor Credit Corporation Company** | Software Engineer | Plano, United States of America | Hybrid | 2-2 yrs (Entry-level) | 7d | [Apply](https://toyota.wd503.myworkdayjobs.com/TMNA/job/Plano-Texas/Software-Engineer_10325070) |
+| **13-5674085 Merrill Lynch, Pierce, Fenner &amp; Smith Inc** | Software Engineer I- Java | Pennington, United States of America | On-site | 2+ yrs (Entry-level) | 7d | [Apply](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Pennington/Software-Engineer-I--Java_26043787) |
+| **Humana Inc.** | Big Data Software Engineer | Waterside Bldg, United States of America | - | 1-2 yrs (Entry-level) | 7d | [Apply](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474) |
+| **CodeRabbit** | Software Engineer - New Grad | San Francisco, CA, United States | - | New Grad | 7d | [Apply](https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51) |
+| **AB3 Nationwide Life and Annuity Insurance Co** | Engineer, Software Engineer | Iowa - Des Moines, 1100 Locust Street, United States of America | Hybrid | 1+ yrs (Entry-level) | 7d | [Apply](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa---Des-Moines-1100-Locust-Street/Engineer--Software-Engineer_101372-1) |
 | **Rubrik** | Software Engineer - Data Protection | Palo Alto, CA | - | 0-2 yrs (Entry-level) | 7d | [Apply](https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058) |
 | **Avery Dennison** | Materials Application Development Engineer II - Packaging and Labels Industry | Miamisburg, OH, United States | On-site | Entry-level | 7d | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000163525909) |
 | **SpaceX** | Security Engineer (Detection Engineering) | Palo Alto, CA | - | 2+ yrs (Entry-level) | 7d | [Apply](https://boards.greenhouse.io/spacex/jobs/8959556002?gh_jid=8959556002) |
@@ -136,16 +144,8 @@ Browse with city, work-mode, and experience filters, match roles to your resume,
 | **SpaceX** | Embedded Software Engineer, Satellite Antenna (Starlink) | Redmond, WA | - | 1+ yrs (Entry-level) | 28d | [Apply](https://boards.greenhouse.io/spacex/jobs/8925605002?gh_jid=8925605002) |
 | **SpaceX** | Software Engineer, Manufacturing | Bastrop, TX | - | 2+ yrs (Entry-level) | 28d | [Apply](https://boards.greenhouse.io/spacex/jobs/8928919002?gh_jid=8928919002) |
 | **SpaceX** | Software Engineer, Full Stack (Data & Video Analysis) | Hawthorne, CA | - | 2+ yrs (Entry-level) | 28d | [Apply](https://boards.greenhouse.io/spacex/jobs/8927919002?gh_jid=8927919002) |
-| **SpaceX** | Thermal Engineer, Satellites (Starlink) | Redmond, WA | - | 1+ yrs (Entry-level) | 28d | [Apply](https://boards.greenhouse.io/spacex/jobs/8925479002?gh_jid=8925479002) |
-| **Anduril** | Materials Engineer, Rocket Motor Systems | McHenry, Mississippi, United States | - | 2+ yrs (Entry-level) | 28d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5282981007?gh_jid=5282981007) |
-| **SpaceX** | Space Lasers Engineer, Satellites (Starlink) | Redmond, WA | - | 1+ yrs (Entry-level) | 29d | [Apply](https://boards.greenhouse.io/spacex/jobs/8924818002?gh_jid=8924818002) |
-| **SpaceX** | Optical Engineer, Satellites (Starlink) | Redmond, WA | - | 1+ yrs (Entry-level) | 29d | [Apply](https://boards.greenhouse.io/spacex/jobs/8924822002?gh_jid=8924822002) |
-| **SpaceX** | Operations Engineer (Starshield) | Hawthorne, CA | - | 1+ yrs (Entry-level) | 29d | [Apply](https://boards.greenhouse.io/spacex/jobs/8927627002?gh_jid=8927627002) |
-| **SpaceX** | Loads and Dynamics Engineer, Satellites (Starlink) | Redmond, WA | - | 1+ yrs (Entry-level) | 29d | [Apply](https://boards.greenhouse.io/spacex/jobs/8917595002?gh_jid=8917595002) |
-| **Smartsheet** | Software Engineer I (Remote Eligible) | -REMOTE, USA- | Remote | 1+ yrs (Entry-level) | 29d | [Apply](https://job-boards.greenhouse.io/smartsheet/jobs/8347710) |
-| **Verkada** | Backend Software Engineer - University Graduate 2027 | San Mateo, CA United States | - | New Grad | 29d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5280545007) |
 
-_Showing the 120 newest verified roles of 153. See the full searchable list on Aupply._
+_Showing the 120 newest verified roles of 161. See the full searchable list on Aupply._
 
 ## Posted in the Last 24 Hours
 
@@ -163,16 +163,16 @@ _Showing the 120 newest verified roles of 153. See the full searchable list on A
 | **Robinhood** | Senior Software Engineer, Developer Infrastructure -I5 | Menlo Park, CA | - | All levels | 9h | [Apply](https://boards.greenhouse.io/robinhood/jobs/8329091?gh_jid=8329091) |
 | **SpaceX** | Sr. Full Chip Physical Verification Engineer (Silicon) | Irvine, CA | - | All levels | 9h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967911002?gh_jid=8967911002) |
 | **SpaceX** | Sr. Software Engineer, Ads Serving | Palo Alto, CA | - | 5+ yrs | 9h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002) |
-| **Anduril** | Senior Supplier Quality Engineer - Barracuda | Costa Mesa, California, United States | - | All levels | 9h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5280007007?gh_jid=5280007007) |
-| **SpaceX** | Sr. GNC Software Engineer (Starship) | Starbase, TX | - | 5+ yrs | 9h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002) |
-| **SpaceX** | GNC Software Engineer (Starship) | Starbase, TX | - | 1+ yrs (Entry-level) | 9h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002) |
-| **SpaceX** | Software Engineer, Ads Serving | Palo Alto, CA | - | 2+ yrs (Entry-level) | 10h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002) |
+| **Anduril** | Senior Supplier Quality Engineer - Barracuda | Costa Mesa, California, United States | - | All levels | 10h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5280007007?gh_jid=5280007007) |
+| **SpaceX** | Sr. GNC Software Engineer (Starship) | Starbase, TX | - | 5+ yrs | 10h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002) |
+| **SpaceX** | GNC Software Engineer (Starship) | Starbase, TX | - | 1+ yrs (Entry-level) | 10h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002) |
+| **SpaceX** | Software Engineer, Ads Serving | Palo Alto, CA | - | 2+ yrs (Entry-level) | 11h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002) |
 | **Snowflake** | Senior Solution Engineer | US-MA-Boston | Hybrid | 3+ yrs | 11h | [Apply](https://jobs.ashbyhq.com/snowflake/a5e82d44-7509-4e1b-a651-ea0934b82a82) |
-| **Discord** | Senior Developer Advocate, Gaming Advertising | San Francisco Bay Area | - | 5+ yrs | 11h | [Apply](https://job-boards.greenhouse.io/discord/jobs/8953922002) |
-| **SpaceX** | Lead Hardware Development Engineer (Starlink) | Bastrop, TX | - | 6+ yrs | 12h | [Apply](https://boards.greenhouse.io/spacex/jobs/8961328002?gh_jid=8961328002) |
-| **SpaceX** | Sr. Ground Software Engineer, LabVIEW (Falcon & Dragon) | Hawthorne, CA | - | 7+ yrs | 13h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967743002?gh_jid=8967743002) |
-| **Databricks** | Sr. Staff Product Security Engineer | United States | - | 12+ yrs | 13h | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002) |
-| **Snowflake** | Senior Software Engineer- Openflow | US-CA-Menlo Park | - | 7+ yrs | 13h | [Apply](https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc) |
+| **Discord** | Senior Developer Advocate, Gaming Advertising | San Francisco Bay Area | - | 5+ yrs | 12h | [Apply](https://job-boards.greenhouse.io/discord/jobs/8953922002) |
+| **SpaceX** | Lead Hardware Development Engineer (Starlink) | Bastrop, TX | - | 6+ yrs | 13h | [Apply](https://boards.greenhouse.io/spacex/jobs/8961328002?gh_jid=8961328002) |
+| **SpaceX** | Sr. Ground Software Engineer, LabVIEW (Falcon & Dragon) | Hawthorne, CA | - | 7+ yrs | 14h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967743002?gh_jid=8967743002) |
+| **Databricks** | Sr. Staff Product Security Engineer | United States | - | 12+ yrs | 14h | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002) |
+| **Snowflake** | Senior Software Engineer- Openflow | US-CA-Menlo Park | - | 7+ yrs | 14h | [Apply](https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc) |
 | **Twilio** | Software Development Engineer 3 | Remote - US | Remote | 4+ yrs | 14h | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405803) |
 | **Twilio** | Machine Learning Engineer 4 | Remote - US | Remote | 5+ yrs | 14h | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405831) |
 | **CodeRabbit** | Forward Deployed Engineer | San Francisco | Hybrid | All levels | 14h | [Apply](https://jobs.ashbyhq.com/coderabbit/b085e245-77be-46d5-a16d-8654d11aeaa8) |
@@ -191,28 +191,28 @@ _Showing the 120 newest verified roles of 153. See the full searchable list on A
 | **SpaceX** | Sr. Embedded Software Engineer (Starlink) | Hawthorne, CA | - | 7+ yrs | 17h | [Apply](https://boards.greenhouse.io/spacex/jobs/8960745002?gh_jid=8960745002) |
 | **Anduril** | System Integration & Test Engineer, Radar Systems | Fort Collins, Colorado, United States | - | 5+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313278007?gh_jid=5313278007) |
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA United States | - | New Grad | 17h | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
-| **Anduril** | Senior Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | 8+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311792007?gh_jid=5311792007) |
-| **Anduril** | Principal Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | 12+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311856007?gh_jid=5311856007) |
-| **Anduril** | Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | All levels | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007) |
-| **Anduril** | Senior Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | 8+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311801007?gh_jid=5311801007) |
-| **Anduril** | Principal Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | 12+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311848007?gh_jid=5311848007) |
-| **Anduril** | Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | All levels | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007) |
-| **Anduril** | Senior RF Engineer | Broomfield, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States | - | 8+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312991007?gh_jid=5312991007) |
-| **Anduril** | RF Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | - | 4+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007) |
+| **Anduril** | Senior Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | 8+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311792007?gh_jid=5311792007) |
+| **Anduril** | Principal Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | 12+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311856007?gh_jid=5311856007) |
+| **Anduril** | Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | All levels | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007) |
+| **Anduril** | Senior Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | 8+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311801007?gh_jid=5311801007) |
+| **Anduril** | Principal Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | 12+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311848007?gh_jid=5311848007) |
+| **Anduril** | Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | All levels | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007) |
+| **Anduril** | Senior RF Engineer | Broomfield, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States | - | 8+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312991007?gh_jid=5312991007) |
+| **Anduril** | RF Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | - | 4+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007) |
 | **Anthropic** | Staff Forward Deployed Engineer, Life Sciences | San Francisco, CA \| New York City, NY | - | All levels | 18h | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5495262008) |
 | **Anduril** | Staff Engineer, Radar Systems | Costa Mesa, California, United States | - | 8+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312968007?gh_jid=5312968007) |
 | **Anduril** | Chief Engineer, Radar Systems | Costa Mesa, California, United States | - | 10+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312958007?gh_jid=5312958007) |
 | **Anduril** | Site Reliability Engineer 2 - Production Engineering | Costa Mesa, California, United States | - | 2+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007) |
 | **Affirm** | Analytics Manager, Full Stack | Remote US; San Francisco, California, United States | Remote | 5+ yrs | 18h | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039111003) |
 | **Elastic** | Senior Security Research Engineer, MLOps | United States | - | All levels | 18h | [Apply](https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102) |
-| **Anduril** | Realtime Software Engineer | Waltham, Massachusetts, United States | - | All levels | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007) |
-| **Anduril** | Principal Digital Hardware Engineer (HDL Development) | Costa Mesa, California, United States | - | 15+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312919007?gh_jid=5312919007) |
-| **Scale AI** | Senior Quality Software Engineer, Agentic Applications | San Francisco, CA | - | 6+ yrs | 18h | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4758377005) |
-| **Anduril** | Senior Software Engineer, Video | Seattle, Washington, United States | - | All levels | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007) |
+| **Anduril** | Realtime Software Engineer | Waltham, Massachusetts, United States | - | All levels | 19h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007) |
+| **Anduril** | Principal Digital Hardware Engineer (HDL Development) | Costa Mesa, California, United States | - | 15+ yrs | 19h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312919007?gh_jid=5312919007) |
+| **Scale AI** | Senior Quality Software Engineer, Agentic Applications | San Francisco, CA | - | 6+ yrs | 19h | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4758377005) |
+| **Anduril** | Senior Software Engineer, Video | Seattle, Washington, United States | - | All levels | 19h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007) |
 | **Airbnb** | Staff Software Engineer, Service Tools | USA | - | 9+ yrs | 19h | [Apply](https://careers.airbnb.com/positions/8431720?gh_jid=8431720) |
 | **SpaceX** | Sr. Wireless Software Engineer (Starlink) | Redmond, WA | - | 2+ yrs | 19h | [Apply](https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002) |
 | **Anduril** | Lead Material Flow Engineer, NPI & Program Launch | Costa Mesa, California, United States | - | 10+ yrs | 20h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312803007?gh_jid=5312803007) |
-| **Okta** | Staff Software Engineer | Bellevue, WA, United States | - | 6+ yrs | 22h | [Apply](https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934) |
+| **Okta** | Staff Software Engineer | Bellevue, WA, United States | - | 6+ yrs | 23h | [Apply](https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934) |
 
 ## Other Recent Software Engineering Openings (Last 14 Days)
 
@@ -228,14 +228,14 @@ _Showing the 120 newest verified roles of 153. See the full searchable list on A
 | **Robinhood** | Senior Software Engineer, Developer Infrastructure -I5 | Menlo Park, CA | - | All levels | 9h | [Apply](https://boards.greenhouse.io/robinhood/jobs/8329091?gh_jid=8329091) |
 | **SpaceX** | Sr. Full Chip Physical Verification Engineer (Silicon) | Irvine, CA | - | All levels | 9h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967911002?gh_jid=8967911002) |
 | **SpaceX** | Sr. Software Engineer, Ads Serving | Palo Alto, CA | - | 5+ yrs | 9h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002) |
-| **Anduril** | Senior Supplier Quality Engineer - Barracuda | Costa Mesa, California, United States | - | All levels | 9h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5280007007?gh_jid=5280007007) |
-| **SpaceX** | Sr. GNC Software Engineer (Starship) | Starbase, TX | - | 5+ yrs | 9h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002) |
+| **Anduril** | Senior Supplier Quality Engineer - Barracuda | Costa Mesa, California, United States | - | All levels | 10h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5280007007?gh_jid=5280007007) |
+| **SpaceX** | Sr. GNC Software Engineer (Starship) | Starbase, TX | - | 5+ yrs | 10h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002) |
 | **Snowflake** | Senior Solution Engineer | US-MA-Boston | Hybrid | 3+ yrs | 11h | [Apply](https://jobs.ashbyhq.com/snowflake/a5e82d44-7509-4e1b-a651-ea0934b82a82) |
-| **Discord** | Senior Developer Advocate, Gaming Advertising | San Francisco Bay Area | - | 5+ yrs | 11h | [Apply](https://job-boards.greenhouse.io/discord/jobs/8953922002) |
-| **SpaceX** | Lead Hardware Development Engineer (Starlink) | Bastrop, TX | - | 6+ yrs | 12h | [Apply](https://boards.greenhouse.io/spacex/jobs/8961328002?gh_jid=8961328002) |
-| **SpaceX** | Sr. Ground Software Engineer, LabVIEW (Falcon & Dragon) | Hawthorne, CA | - | 7+ yrs | 13h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967743002?gh_jid=8967743002) |
-| **Databricks** | Sr. Staff Product Security Engineer | United States | - | 12+ yrs | 13h | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002) |
-| **Snowflake** | Senior Software Engineer- Openflow | US-CA-Menlo Park | - | 7+ yrs | 13h | [Apply](https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc) |
+| **Discord** | Senior Developer Advocate, Gaming Advertising | San Francisco Bay Area | - | 5+ yrs | 12h | [Apply](https://job-boards.greenhouse.io/discord/jobs/8953922002) |
+| **SpaceX** | Lead Hardware Development Engineer (Starlink) | Bastrop, TX | - | 6+ yrs | 13h | [Apply](https://boards.greenhouse.io/spacex/jobs/8961328002?gh_jid=8961328002) |
+| **SpaceX** | Sr. Ground Software Engineer, LabVIEW (Falcon & Dragon) | Hawthorne, CA | - | 7+ yrs | 14h | [Apply](https://boards.greenhouse.io/spacex/jobs/8967743002?gh_jid=8967743002) |
+| **Databricks** | Sr. Staff Product Security Engineer | United States | - | 12+ yrs | 14h | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002) |
+| **Snowflake** | Senior Software Engineer- Openflow | US-CA-Menlo Park | - | 7+ yrs | 14h | [Apply](https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc) |
 | **Twilio** | Software Development Engineer 3 | Remote - US | Remote | 4+ yrs | 14h | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405803) |
 | **Twilio** | Machine Learning Engineer 4 | Remote - US | Remote | 5+ yrs | 14h | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405831) |
 | **CodeRabbit** | Forward Deployed Engineer | San Francisco | Hybrid | All levels | 14h | [Apply](https://jobs.ashbyhq.com/coderabbit/b085e245-77be-46d5-a16d-8654d11aeaa8) |
@@ -252,28 +252,28 @@ _Showing the 120 newest verified roles of 153. See the full searchable list on A
 | **Anduril** | Staff Mission Systems Software Engineer | Costa Mesa, California, United States | - | 12+ yrs | 16h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313358007?gh_jid=5313358007) |
 | **SpaceX** | Sr. Embedded Software Engineer (Starlink) | Hawthorne, CA | - | 7+ yrs | 17h | [Apply](https://boards.greenhouse.io/spacex/jobs/8960745002?gh_jid=8960745002) |
 | **Anduril** | System Integration & Test Engineer, Radar Systems | Fort Collins, Colorado, United States | - | 5+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313278007?gh_jid=5313278007) |
-| **Anduril** | Senior Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | 8+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311792007?gh_jid=5311792007) |
-| **Anduril** | Principal Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | 12+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311856007?gh_jid=5311856007) |
-| **Anduril** | Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | All levels | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007) |
-| **Anduril** | Senior Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | 8+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311801007?gh_jid=5311801007) |
-| **Anduril** | Principal Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | 12+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311848007?gh_jid=5311848007) |
-| **Anduril** | Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | All levels | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007) |
-| **Anduril** | Senior RF Engineer | Broomfield, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States | - | 8+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312991007?gh_jid=5312991007) |
-| **Anduril** | RF Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | - | 4+ yrs | 17h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007) |
+| **Anduril** | Senior Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | 8+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311792007?gh_jid=5311792007) |
+| **Anduril** | Principal Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | 12+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311856007?gh_jid=5311856007) |
+| **Anduril** | Fuel Systems Engineer, Missiles | Costa Mesa, California, United States | - | All levels | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007) |
+| **Anduril** | Senior Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | 8+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311801007?gh_jid=5311801007) |
+| **Anduril** | Principal Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | 12+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311848007?gh_jid=5311848007) |
+| **Anduril** | Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | - | All levels | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007) |
+| **Anduril** | Senior RF Engineer | Broomfield, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States | - | 8+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312991007?gh_jid=5312991007) |
+| **Anduril** | RF Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | - | 4+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007) |
 | **Anthropic** | Staff Forward Deployed Engineer, Life Sciences | San Francisco, CA \| New York City, NY | - | All levels | 18h | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5495262008) |
 | **Anduril** | Staff Engineer, Radar Systems | Costa Mesa, California, United States | - | 8+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312968007?gh_jid=5312968007) |
 | **Anduril** | Chief Engineer, Radar Systems | Costa Mesa, California, United States | - | 10+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312958007?gh_jid=5312958007) |
 | **Anduril** | Site Reliability Engineer 2 - Production Engineering | Costa Mesa, California, United States | - | 2+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007) |
 | **Affirm** | Analytics Manager, Full Stack | Remote US; San Francisco, California, United States | Remote | 5+ yrs | 18h | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039111003) |
 | **Elastic** | Senior Security Research Engineer, MLOps | United States | - | All levels | 18h | [Apply](https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102) |
-| **Anduril** | Realtime Software Engineer | Waltham, Massachusetts, United States | - | All levels | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007) |
-| **Anduril** | Principal Digital Hardware Engineer (HDL Development) | Costa Mesa, California, United States | - | 15+ yrs | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312919007?gh_jid=5312919007) |
-| **Scale AI** | Senior Quality Software Engineer, Agentic Applications | San Francisco, CA | - | 6+ yrs | 18h | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4758377005) |
-| **Anduril** | Senior Software Engineer, Video | Seattle, Washington, United States | - | All levels | 18h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007) |
+| **Anduril** | Realtime Software Engineer | Waltham, Massachusetts, United States | - | All levels | 19h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007) |
+| **Anduril** | Principal Digital Hardware Engineer (HDL Development) | Costa Mesa, California, United States | - | 15+ yrs | 19h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312919007?gh_jid=5312919007) |
+| **Scale AI** | Senior Quality Software Engineer, Agentic Applications | San Francisco, CA | - | 6+ yrs | 19h | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4758377005) |
+| **Anduril** | Senior Software Engineer, Video | Seattle, Washington, United States | - | All levels | 19h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007) |
 | **Airbnb** | Staff Software Engineer, Service Tools | USA | - | 9+ yrs | 19h | [Apply](https://careers.airbnb.com/positions/8431720?gh_jid=8431720) |
 | **SpaceX** | Sr. Wireless Software Engineer (Starlink) | Redmond, WA | - | 2+ yrs | 19h | [Apply](https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002) |
 | **Anduril** | Lead Material Flow Engineer, NPI & Program Launch | Costa Mesa, California, United States | - | 10+ yrs | 20h | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5312803007?gh_jid=5312803007) |
-| **Okta** | Staff Software Engineer | Bellevue, WA, United States | - | 6+ yrs | 22h | [Apply](https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934) |
+| **Okta** | Staff Software Engineer | Bellevue, WA, United States | - | 6+ yrs | 23h | [Apply](https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934) |
 | **SpaceX** | Software Engineer, X Core Product | Palo Alto, CA | - | 5+ yrs | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8966716002?gh_jid=8966716002) |
 | **SpaceX** | Software Engineer, Safety | Palo Alto, CA | - | All levels | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002) |
 | **Exa** | GTM Systems Engineer | San Francisco, California | On-site | All levels | 1d | [Apply](https://jobs.ashbyhq.com/exa/36daa8de-b491-4053-ace7-dfda7717fe55) |
