@@ -1,0 +1,34 @@
+name: Report a closed job
+description: Flag a listed opening that is no longer accepting applications or has an outdated link.
+title: "[Closed] Company - Role Title"
+labels: ["closed-job"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company and role title
+      placeholder: e.g. Acme - Software Engineer I
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Listed apply URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: What happened when you opened the link?
+      options:
+        - Job says closed / no longer accepting applications
+        - Redirects to generic careers homepage
+        - 404 / page not found
+        - Incorrect location or experience level
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional details (optional)

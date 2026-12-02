@@ -1,0 +1,66 @@
+name: Suggest a job
+description: Submit an open full-time software engineering role in the US with a direct employer application link.
+title: "[Job] Company - Role Title"
+labels: ["job-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Submit an open full-time software engineering role in the US. Every submission is verified against the employer's
+        official career site or ATS before being added to the shared feed powering this list and
+        [Aupply Jobs](https://www.aupply.com/jobs/us).
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+      placeholder: e.g. Stripe, SpaceX, Twilio
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Job title
+      placeholder: e.g. Software Engineer I / New Grad 2026
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct employer or ATS application URL
+      description: Official careers page or Greenhouse/Lever/Ashby/Workday/SmartRecruiters link (no aggregator links).
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: US location or remote eligibility
+      placeholder: e.g. San Francisco, CA / Seattle, WA / Remote - US
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Experience eligibility
+      options:
+        - New Grad / University Graduate (Full-time)
+        - Entry-Level / Junior (0-2 years, Full-time)
+        - Other experienced software engineering role
+    validations:
+      required: true
+  - type: dropdown
+    id: work_mode
+    attributes:
+      label: Work mode
+      options:
+        - On-site
+        - Hybrid
+        - Remote (US)
+        - Unspecified
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
+      description: Graduation window, visa sponsorship, or compensation details explicitly stated by the employer.
