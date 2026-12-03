@@ -1,140 +1,492 @@
 {
   "market": "US",
   "source": "https://www.aupply.com/jobs/us",
-  "snapshot_at": "2026-12-02T12:58:52.917+00:00",
-  "count": 554,
+  "snapshot_at": "2026-12-03T04:07:00.32+00:00",
+  "count": 563,
   "jobs": [
     {
-      "company": "Verkada",
-      "title": "Senior Backend Engineer - Intercom",
-      "location": "San Mateo, CA United States",
-      "work_mode": null,
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-02T03:21:46+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313913007"
-    },
-    {
-      "company": "Verkada",
-      "title": "Senior Backend Engineer",
-      "location": "San Mateo, CA United States",
-      "work_mode": null,
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-02T03:20:53+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313912007"
-    },
-    {
-      "company": "Verkada",
-      "title": "Staff Frontend Engineer - Mapping & Spatial Platform",
-      "location": "San Mateo, CA United States",
+      "company": "Anduril",
+      "title": "Senior Product Quality Engineer - EagleEye",
+      "location": "Costa Mesa, California, United States",
       "work_mode": null,
       "experience": "5+ yrs",
       "new_grad": false,
-      "posted_at": "2026-12-02T03:20:11+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313911007"
+      "posted_at": "2026-12-03T03:48:40+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5263859007?gh_jid=5263859007"
     },
     {
-      "company": "Verkada",
-      "title": "Staff Backend Engineer - Licensing & Revenue Platform",
-      "location": "San Mateo, CA United States",
+      "company": "OpenAI",
+      "title": "Software Engineer, Inference Services - Multicloud",
+      "location": "San Francisco",
       "work_mode": null,
-      "experience": "8+ yrs",
+      "experience": "All levels",
       "new_grad": false,
-      "posted_at": "2026-12-02T03:18:45+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313910007"
+      "posted_at": "2026-12-03T02:41:51.073+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b"
     },
     {
-      "company": "Verkada",
-      "title": "Senior Frontend Engineer - Web Platform",
-      "location": "San Mateo, CA United States",
-      "work_mode": null,
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-02T03:17:56+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313909007"
-    },
-    {
-      "company": "Verkada",
-      "title": "Senior Frontend Engineer - Access Control",
-      "location": "San Mateo, CA United States",
-      "work_mode": null,
+      "company": "Reddit",
+      "title": "Senior Staff Engineer, Ads Formats, Catalogs and Safety",
+      "location": "Remote - United States",
+      "work_mode": "remote",
       "experience": "7+ yrs",
       "new_grad": false,
-      "posted_at": "2026-12-02T03:16:42+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313908007"
-    },
-    {
-      "company": "Verkada",
-      "title": "Senior Backend Engineer - Device Platform",
-      "location": "San Mateo, CA United States",
-      "work_mode": null,
-      "experience": "6+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-02T03:15:19+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313907007"
-    },
-    {
-      "company": "Robinhood",
-      "title": "Senior Software Engineer, Developer Infrastructure -I5",
-      "location": "Menlo Park, CA",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-02T02:18:29+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8329091?gh_jid=8329091"
+      "posted_at": "2026-12-03T01:51:32+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8440092"
     },
     {
       "company": "SpaceX",
-      "title": "Sr. Full Chip Physical Verification Engineer (Silicon)",
-      "location": "Irvine, CA",
+      "title": "Build Engineer (Enterprise Products)",
+      "location": "Redmond, WA",
       "work_mode": null,
-      "experience": "All levels",
+      "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-12-02T01:59:05+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967911002?gh_jid=8967911002"
+      "posted_at": "2026-12-03T01:41:58+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8969606002?gh_jid=8969606002"
     },
     {
       "company": "SpaceX",
-      "title": "Sr. Software Engineer, Ads Serving",
-      "location": "Palo Alto, CA",
+      "title": "RF Front-End Module Design Engineer (RFIC Engineering)",
+      "location": "Redmond, WA",
       "work_mode": null,
-      "experience": "5+ yrs",
+      "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-12-02T01:53:44+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002"
+      "posted_at": "2026-12-03T01:29:56+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002"
+    },
+    {
+      "company": "Reddit",
+      "title": "Full-Stack Software Engineer, Signals",
+      "location": "Remote - United States",
+      "work_mode": "remote",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-03T00:45:26+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8415139"
+    },
+    {
+      "company": "Zoox",
+      "title": "Senior / Staff Machine Learning Engineer - Planning",
+      "location": "Foster City, CA",
+      "work_mode": "hybrid",
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-03T00:35:14.86+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138"
     },
     {
       "company": "Anduril",
-      "title": "Senior Supplier Quality Engineer - Barracuda",
+      "title": "Mission Systems Radar Engineer, Clearance Eligible",
       "location": "Costa Mesa, California, United States",
       "work_mode": null,
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-03T00:33:35+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5315176007?gh_jid=5315176007"
+    },
+    {
+      "company": "Zoox",
+      "title": "Machine Learning Engineer - Planning",
+      "location": "Foster City, CA",
+      "work_mode": "hybrid",
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-03T00:29:16.546+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08"
+    },
+    {
+      "company": "Anduril",
+      "title": "Senior Systems Engineer, Enabling Technology",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-03T00:00:18+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5315120007?gh_jid=5315120007"
+    },
+    {
+      "company": "Western Digital",
+      "title": "Hardware PCB Layout Engineer",
+      "location": "San Jose, CA, United States",
+      "work_mode": "hybrid",
       "experience": "All levels",
       "new_grad": false,
-      "posted_at": "2026-12-02T01:44:17+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5280007007?gh_jid=5280007007"
+      "posted_at": "2026-12-02T23:36:46.655+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000164914339"
+    },
+    {
+      "company": "Instacart",
+      "title": "Senior Software Engineer II - Ads Quality",
+      "location": "United States - Remote",
+      "work_mode": "remote",
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T23:34:29+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://instacart.careers/job?gh_jid=8439830"
+    },
+    {
+      "company": "Instacart",
+      "title": "Senior Software Engineer II, Ads Data Solutions Engineering",
+      "location": "United States - Remote",
+      "work_mode": "remote",
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T23:34:27+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://instacart.careers/job?gh_jid=8439829"
     },
     {
       "company": "SpaceX",
-      "title": "Sr. GNC Software Engineer (Starship)",
-      "location": "Starbase, TX",
+      "title": "Sr. RF Front-End Module Design Engineer (RFIC Engineering)",
+      "location": "Redmond, WA",
       "work_mode": null,
       "experience": "5+ yrs",
       "new_grad": false,
-      "posted_at": "2026-12-02T01:41:24+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002"
+      "posted_at": "2026-12-02T23:31:03+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8961321002?gh_jid=8961321002"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
+      "location": "San Francisco",
+      "work_mode": "hybrid",
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T23:26:19.991+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce"
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer, Digital Native Enterprise",
+      "location": "Boston, MA",
+      "work_mode": "hybrid",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T23:13:12+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8430515?gh_jid=8430515"
+    },
+    {
+      "company": "Western Digital",
+      "title": "Senior Design & Failure Analysis Engineer",
+      "location": "Irvine, CA, United States",
+      "work_mode": "onsite",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T23:00:40.899+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000164911129"
+    },
+    {
+      "company": "Coursera",
+      "title": "Senior Solutions Engineer, Higher Ed/Government",
+      "location": "United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T22:32:04+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/coursera/jobs/6277506004"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer, Kubernetes",
+      "location": "Bastrop, TX",
+      "work_mode": null,
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T22:13:23+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Simulation",
+      "location": "Hawthorne, CA",
+      "work_mode": null,
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T22:08:42+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966378002?gh_jid=8966378002"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, Fleet Observability & Telemetry",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T21:18:34+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499340008"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Security Engineer, Infrastructure (Starlink)",
+      "location": "Redmond, WA",
+      "work_mode": null,
+      "experience": "2+ yrs (Entry-level)",
+      "new_grad": false,
+      "posted_at": "2026-12-02T21:18:08+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Security Engineer, Identity and Access (Starlink)",
+      "location": "Hawthorne, CA",
+      "work_mode": null,
+      "experience": "2+ yrs (Entry-level)",
+      "new_grad": false,
+      "posted_at": "2026-12-02T21:14:59+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8969418002?gh_jid=8969418002"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, Cloud Billing & Cost Attribution",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T20:58:33+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499346008"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Frontend Software Engineer, Dots",
+      "location": "New York City",
+      "work_mode": "hybrid",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T20:57:05.478+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Staff+ Site Reliability Engineer, Fleet & Capacity",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T20:43:31+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499333008"
+    },
+    {
+      "company": "Gusto",
+      "title": "Staff Software Engineer, Compliance Intelligence",
+      "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "work_mode": "hybrid",
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T20:19:34+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8311020"
+    },
+    {
+      "company": "OneApp",
+      "title": "Applied Scientist",
+      "location": "United States (Remote)",
+      "work_mode": "remote",
+      "experience": "4+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T20:04:44.859+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/oneapp/0ceb0ec0-d488-4bb4-82d7-4f79736380ee"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, Internal Tooling Platform",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T19:44:19+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008"
+    },
+    {
+      "company": "Reddit",
+      "title": "Senior Software Engineer",
+      "location": "New York City, NY",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T19:42:03+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8433650"
+    },
+    {
+      "company": "Reddit",
+      "title": "Machine Learning Engineer",
+      "location": "San Francisco, CA",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T19:39:00+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8433778"
+    },
+    {
+      "company": "Robinhood",
+      "title": "Software Engineer, Agentic Trading",
+      "location": "Menlo Park, CA; New York, NY",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T19:26:47+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8406591?gh_jid=8406591"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Aerospace Sr. Software Engineer (Starfall)",
+      "location": "Hawthorne, CA",
+      "work_mode": null,
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T19:10:24+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8969380002?gh_jid=8969380002"
+    },
+    {
+      "company": "Zoox",
+      "title": "Senior Systems Engineer, Fail Operational Safety Strategy",
+      "location": "Foster City, CA",
+      "work_mode": "hybrid",
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T18:54:42.985+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.lever.co/zoox/8e0180cd-9002-4b0a-a3e4-b5edcebe58a8"
+    },
+    {
+      "company": "Avery Dennison",
+      "title": "Senior Process Engineer",
+      "location": "Painesville, OH, United States",
+      "work_mode": "onsite",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T18:28:10.573+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000164864414"
+    },
+    {
+      "company": "Airbnb",
+      "title": "Staff Machine Learning Engineer, AI Platform",
+      "location": "United States",
+      "work_mode": null,
+      "experience": "9+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T18:12:41+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://careers.airbnb.com/positions/8412761?gh_jid=8412761"
+    },
+    {
+      "company": "Elastic",
+      "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
+      "location": "United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T18:00:28+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8438486&gh_jid=8438486"
+    },
+    {
+      "company": "Anduril",
+      "title": "Sr. Test Automation EE",
+      "location": "Ashville, Ohio, United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T17:59:55+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5298586007?gh_jid=5298586007"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Software Engineer, Workload Validation",
+      "location": "San Francisco",
+      "work_mode": "hybrid",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T17:40:28.989+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703"
+    },
+    {
+      "company": "LangChain",
+      "title": "Senior Front End Engineer, Enterprise Readiness & Identity",
+      "location": "New York, NY",
+      "work_mode": "onsite",
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T16:44:39.036+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/langchain/1c297289-0fab-442e-8382-ecb30241a2e2"
+    },
+    {
+      "company": "Anduril",
+      "title": "Mission Software Engineer",
+      "location": "Waltham, Massachusetts, United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T16:38:10+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5314337007?gh_jid=5314337007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Electrical Design Engineer, Expeditionary Systems",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T16:36:06+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5314324007?gh_jid=5314324007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Mission Software Engineer, Intelligence Systems",
+      "location": "Reston, Virginia, United States",
+      "work_mode": null,
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T14:15:33+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Senior Mission Software Engineer",
+      "location": "Waltham, Massachusetts, United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T12:56:09+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312927007?gh_jid=5312927007"
     },
     {
       "company": "SpaceX",
@@ -144,7 +496,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-12-02T01:37:16+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002"
     },
     {
@@ -155,261 +507,8 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-12-02T00:43:10+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002"
-    },
-    {
-      "company": "Snowflake",
-      "title": "Senior Solution Engineer",
-      "location": "US-MA-Boston",
-      "work_mode": "hybrid",
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-02T00:05:31.209+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.ashbyhq.com/snowflake/a5e82d44-7509-4e1b-a651-ea0934b82a82"
-    },
-    {
-      "company": "Discord",
-      "title": "Senior Developer Advocate, Gaming Advertising",
-      "location": "San Francisco Bay Area",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T23:36:37+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8953922002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Lead Hardware Development Engineer (Starlink)",
-      "location": "Bastrop, TX",
-      "work_mode": null,
-      "experience": "6+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T22:44:26+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8961328002?gh_jid=8961328002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Ground Software Engineer, LabVIEW (Falcon & Dragon)",
-      "location": "Hawthorne, CA",
-      "work_mode": null,
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T21:46:17+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967743002?gh_jid=8967743002"
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Staff Product Security Engineer",
-      "location": "United States",
-      "work_mode": null,
-      "experience": "12+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T21:41:09+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002"
-    },
-    {
-      "company": "Snowflake",
-      "title": "Senior Software Engineer- Openflow",
-      "location": "US-CA-Menlo Park",
-      "work_mode": null,
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T21:40:25.696+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc"
-    },
-    {
-      "company": "Twilio",
-      "title": "Software Development Engineer 3",
-      "location": "Remote - US",
-      "work_mode": "remote",
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T21:02:29+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405803"
-    },
-    {
-      "company": "Twilio",
-      "title": "Machine Learning Engineer 4",
-      "location": "Remote - US",
-      "work_mode": "remote",
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T21:01:36+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405831"
-    },
-    {
-      "company": "CodeRabbit",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco",
-      "work_mode": "hybrid",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T20:50:22.999+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.ashbyhq.com/coderabbit/b085e245-77be-46d5-a16d-8654d11aeaa8"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Flight Software Engineer (Starlink Mobile)",
-      "location": "Redmond, WA",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T20:25:54+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002"
-    },
-    {
-      "company": "Twilio",
-      "title": "Software Engineer Platform Access L3",
-      "location": "Remote - US",
-      "work_mode": "remote",
-      "experience": "Entry-level",
-      "new_grad": false,
-      "posted_at": "2026-12-01T20:15:21+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8419044"
-    },
-    {
-      "company": "Avery Dennison",
-      "title": "Senior Process Engineer",
-      "location": "Painesville, OH, United States",
-      "work_mode": "onsite",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T19:51:35.739+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000164640183"
-    },
-    {
-      "company": "Adyen",
-      "title": "Senior Software Engineer (Java) - Credit Card Payments",
-      "location": "Chicago",
-      "work_mode": null,
-      "experience": "8+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T19:15:45+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8430913"
-    },
-    {
-      "company": "Spotify",
-      "title": "Security Engineer - Incident Management",
-      "location": "New York, NY",
-      "work_mode": "remote",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T19:13:21.718+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86"
-    },
-    {
-      "company": "Smartsheet",
-      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
-      "location": "-REMOTE, USA-",
-      "work_mode": "remote",
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T19:12:53+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8434679"
-    },
-    {
-      "company": "ClickHouse",
-      "title": "Senior Software Engineer - Cloud Operator",
-      "location": "United States",
-      "work_mode": "remote",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T19:04:18.502+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6"
-    },
-    {
-      "company": "Anduril",
-      "title": "Mission Systems Software Engineer",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T18:58:52+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Mission Systems Firmware Engineer",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T18:57:59+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Senior Mission Systems Firmware Engineer",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T18:55:35+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313364007?gh_jid=5313364007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Senior Mission Systems Software Engineer",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "8+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T18:53:36+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313361007?gh_jid=5313361007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Staff Mission Systems Software Engineer",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "12+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T18:52:16+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313358007?gh_jid=5313358007"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Embedded Software Engineer (Starlink)",
-      "location": "Hawthorne, CA",
-      "work_mode": null,
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T18:07:27+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8960745002?gh_jid=8960745002"
-    },
-    {
-      "company": "Anduril",
-      "title": "System Integration & Test Engineer, Radar Systems",
-      "location": "Fort Collins, Colorado, United States",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T18:07:11+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313278007?gh_jid=5313278007"
     },
     {
       "company": "Verkada",
@@ -419,239 +518,8 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-12-01T18:04:16+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Senior Fuel Systems Engineer, Missiles",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "8+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:44:35+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311792007?gh_jid=5311792007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Principal Fuel Systems Engineer, Missiles",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "12+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:44:32+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311856007?gh_jid=5311856007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Fuel Systems Engineer, Missiles",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:44:28+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Senior Fuel Systems Engineer, Aircraft",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "8+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:43:38+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311801007?gh_jid=5311801007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Principal Fuel Systems Engineer, Aircraft",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "12+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:43:36+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311848007?gh_jid=5311848007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Fuel Systems Engineer, Aircraft",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:43:32+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Senior RF Engineer",
-      "location": "Broomfield, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States",
-      "work_mode": null,
-      "experience": "8+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:30:00+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312991007?gh_jid=5312991007"
-    },
-    {
-      "company": "Anduril",
-      "title": "RF Engineer",
-      "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-      "work_mode": null,
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:29:04+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Staff Forward Deployed Engineer, Life Sciences",
-      "location": "San Francisco, CA | New York City, NY",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:21:43+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008"
-    },
-    {
-      "company": "Anduril",
-      "title": "Staff Engineer, Radar Systems",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "8+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:17:36+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312968007?gh_jid=5312968007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Chief Engineer, Radar Systems",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "10+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:13:29+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312958007?gh_jid=5312958007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Site Reliability Engineer 2 - Production Engineering",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "2+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T17:04:07+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312937007?gh_jid=5312937007"
-    },
-    {
-      "company": "Affirm",
-      "title": "Analytics Manager, Full Stack",
-      "location": "Remote US; San Francisco, California, United States",
-      "work_mode": "remote",
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T16:54:00+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8039111003"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Security Research Engineer, MLOps",
-      "location": "United States",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T16:53:29+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102"
-    },
-    {
-      "company": "Anduril",
-      "title": "Realtime Software Engineer",
-      "location": "Waltham, Massachusetts, United States",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T16:46:07+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5300415007?gh_jid=5300415007"
-    },
-    {
-      "company": "Anduril",
-      "title": "Principal Digital Hardware Engineer (HDL Development)",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "15+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T16:40:40+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312919007?gh_jid=5312919007"
-    },
-    {
-      "company": "Scale AI",
-      "title": "Senior Quality Software Engineer, Agentic Applications",
-      "location": "San Francisco, CA",
-      "work_mode": null,
-      "experience": "6+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T16:32:31+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4758377005"
-    },
-    {
-      "company": "Anduril",
-      "title": "Senior Software Engineer, Video",
-      "location": "Seattle, Washington, United States",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T16:28:28+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312905007?gh_jid=5312905007"
-    },
-    {
-      "company": "Airbnb",
-      "title": "Staff Software Engineer, Service Tools",
-      "location": "USA",
-      "work_mode": null,
-      "experience": "9+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T16:23:36+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Wireless Software Engineer (Starlink)",
-      "location": "Redmond, WA",
-      "work_mode": null,
-      "experience": "2+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T16:22:58+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002"
-    },
-    {
-      "company": "Anduril",
-      "title": "Lead Material Flow Engineer, NPI & Program Launch",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "10+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T14:57:30+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312803007?gh_jid=5312803007"
     },
     {
       "company": "SpaceX",
@@ -661,7 +529,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-12-01T08:50:55+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966709002?gh_jid=8966709002"
     },
     {
@@ -672,7 +540,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-12-01T02:09:03+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946222002?gh_jid=8946222002"
     },
     {
@@ -683,7 +551,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-12-01T00:12:01+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002"
     },
     {
@@ -694,7 +562,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-30T22:48:43+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8959252002?gh_jid=8959252002"
     },
     {
@@ -705,19 +573,8 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-11-30T22:47:57+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Materials Engineer, Applications Engineering",
-      "location": "Hawthorne, CA",
-      "work_mode": null,
-      "experience": "2+ yrs (Entry-level)",
-      "new_grad": false,
-      "posted_at": "2026-11-30T21:56:01+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8961528002?gh_jid=8961528002"
     },
     {
       "company": "SpaceX",
@@ -727,30 +584,30 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-30T21:01:03+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002"
     },
     {
       "company": "SpaceX",
       "title": "Software Engineer, Kernels/CUDA (C++)",
-      "location": "Seattle, WA",
+      "location": "Palo Alto, CA",
       "work_mode": null,
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-30T20:50:11+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002"
+      "posted_at": "2026-11-30T20:50:09+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002"
     },
     {
       "company": "SpaceX",
       "title": "Software Engineer, Network (C++)",
-      "location": "Palo Alto, CA",
+      "location": "Seattle, WA",
       "work_mode": null,
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-30T20:43:36+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002"
+      "posted_at": "2026-11-30T20:43:37+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002"
     },
     {
       "company": "SpaceX",
@@ -760,7 +617,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-30T20:28:49+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002"
     },
     {
@@ -771,19 +628,19 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-30T20:25:42+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002"
     },
     {
       "company": "SpaceX",
       "title": "Software Engineer, Training/Inference (C++)",
-      "location": "Seattle, WA",
+      "location": "Palo Alto, CA",
       "work_mode": null,
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-30T20:22:16+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002"
+      "posted_at": "2026-11-30T20:22:06+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002"
     },
     {
       "company": "SpaceX",
@@ -793,7 +650,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-30T20:12:47+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002"
     },
     {
@@ -804,7 +661,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-30T18:50:42+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5303349007?gh_jid=5303349007"
     },
     {
@@ -815,7 +672,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-27T20:33:03+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://stripe.com/jobs/search?gh_jid=8421434"
     },
     {
@@ -826,7 +683,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-26T01:13:44+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8942144002"
     },
     {
@@ -837,41 +694,41 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-26T00:21:04+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002"
     },
     {
       "company": "SpaceX",
       "title": "Software Engineer, C++ (Starlink)",
-      "location": "Palo Alto, CA",
+      "location": "Redmond, WA",
       "work_mode": null,
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-26T00:20:59+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002"
+      "posted_at": "2026-11-26T00:21:01+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002"
     },
     {
       "company": "SpaceX",
       "title": "Software Engineer, Low Latency Computing (Starlink)",
-      "location": "Redmond, WA",
+      "location": "Palo Alto, CA",
       "work_mode": null,
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-26T00:13:42+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002"
+      "posted_at": "2026-11-26T00:13:44+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002"
     },
     {
       "company": "SpaceX",
       "title": "Software Engineer, High Performance Computing (Starlink)",
-      "location": "Redmond, WA",
+      "location": "Palo Alto, CA",
       "work_mode": null,
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-26T00:13:38+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002"
+      "posted_at": "2026-11-26T00:13:40+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002"
     },
     {
       "company": "SpaceX",
@@ -881,7 +738,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-26T00:13:35+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002"
     },
     {
@@ -892,7 +749,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-26T00:07:50+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002"
     },
     {
@@ -931,13 +788,13 @@
     {
       "company": "SpaceX",
       "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Starbase, TX",
+      "location": "Cape Canaveral, FL",
       "work_mode": null,
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-25T21:55:51+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002"
+      "posted_at": "2026-11-25T21:55:54+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002"
     },
     {
       "company": "SpaceX",
@@ -947,7 +804,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-25T21:07:58+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8963020002?gh_jid=8963020002"
     },
     {
@@ -958,7 +815,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-25T18:36:49+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8961642002?gh_jid=8961642002"
     },
     {
@@ -969,7 +826,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-25T17:56:17+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957969002?gh_jid=8957969002"
     },
     {
@@ -980,7 +837,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-25T17:38:11.293+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000163740399"
     },
     {
@@ -1046,7 +903,7 @@
       "experience": "0-2 yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-24T19:37:58+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058"
     },
     {
@@ -1057,7 +914,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-24T18:17:16.64+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000163525909"
     },
     {
@@ -1068,7 +925,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-24T16:54:52+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8959556002?gh_jid=8959556002"
     },
     {
@@ -1079,7 +936,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-24T00:54:11+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8959423002?gh_jid=8959423002"
     },
     {
@@ -1090,7 +947,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-23T18:11:08+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8958369002?gh_jid=8958369002"
     },
     {
@@ -1101,7 +958,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-23T15:22:02.476+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000163250703"
     },
     {
@@ -1112,7 +969,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-21T19:09:41+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957661002?gh_jid=8957661002"
     },
     {
@@ -1123,7 +980,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-21T18:29:46+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957885002?gh_jid=8957885002"
     },
     {
@@ -1134,7 +991,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-11-21T18:20:10+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002"
     },
     {
@@ -1145,7 +1002,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-21T17:23:25+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957866002?gh_jid=8957866002"
     },
     {
@@ -1156,7 +1013,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-11-21T01:06:04+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957363002?gh_jid=8957363002"
     },
     {
@@ -1167,7 +1024,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-20T21:52:48+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957263002?gh_jid=8957263002"
     },
     {
@@ -1178,7 +1035,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-20T20:57:22.389+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.ashbyhq.com/handshake/52be2db3-794d-466e-b3be-cae5d1ab5232"
     },
     {
@@ -1189,7 +1046,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-20T20:56:15+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8947472002?gh_jid=8947472002"
     },
     {
@@ -1200,7 +1057,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-20T20:49:41+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8943795002?gh_jid=8943795002"
     },
     {
@@ -1211,7 +1068,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-20T18:46:31+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8947952002?gh_jid=8947952002"
     },
     {
@@ -1222,7 +1079,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-20T16:43:30+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5303553007?gh_jid=5303553007"
     },
     {
@@ -1233,7 +1090,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-20T16:42:31+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007"
     },
     {
@@ -1244,7 +1101,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-20T16:40:06+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007"
     },
     {
@@ -1255,7 +1112,7 @@
       "experience": "1-3 yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-19T22:00:52+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/okx/jobs/8209722003"
     },
     {
@@ -1266,7 +1123,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-19T09:37:07+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8398779?gh_jid=8398779"
     },
     {
@@ -1277,7 +1134,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-19T01:03:29+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8753321002?gh_jid=8753321002"
     },
     {
@@ -1288,19 +1145,8 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-19T00:49:22+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8950291002?gh_jid=8950291002"
-    },
-    {
-      "company": "Bosch",
-      "title": "Product Development Engineer",
-      "location": "Farmington Hills, MI, United States",
-      "work_mode": "hybrid",
-      "experience": "Entry-level",
-      "new_grad": false,
-      "posted_at": "2026-11-18T21:16:35.803+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000162393449"
     },
     {
       "company": "SpaceX",
@@ -1310,7 +1156,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-18T20:58:31+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8950626002?gh_jid=8950626002"
     },
     {
@@ -1321,7 +1167,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-17T22:06:52+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8945159002?gh_jid=8945159002"
     },
     {
@@ -1332,7 +1178,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-17T20:38:37+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8948664002?gh_jid=8948664002"
     },
     {
@@ -1343,7 +1189,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-17T17:11:53.596+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000162133814"
     },
     {
@@ -1354,7 +1200,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-16T22:52:51+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5213093007?gh_jid=5213093007"
     },
     {
@@ -1365,7 +1211,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-16T22:12:06+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8943817002?gh_jid=8943817002"
     },
     {
@@ -1376,7 +1222,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-16T21:33:39+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8943580002?gh_jid=8943580002"
     },
     {
@@ -1387,19 +1233,19 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-16T20:28:17+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5296748007"
     },
     {
       "company": "SpaceX",
       "title": "Software Engineer (Platform Team)",
-      "location": "Hawthorne, CA",
+      "location": "Starbase, TX",
       "work_mode": null,
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-16T19:39:56+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8940459002?gh_jid=8940459002"
+      "posted_at": "2026-11-16T19:40:03+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8940470002?gh_jid=8940470002"
     },
     {
       "company": "Robinhood",
@@ -1409,7 +1255,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-16T18:35:06+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8385931?gh_jid=8385931"
     },
     {
@@ -1420,7 +1266,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-16T18:05:48+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8943806002?gh_jid=8943806002"
     },
     {
@@ -1431,7 +1277,7 @@
       "experience": "0-2 yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-14T00:59:08+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5196267007?gh_jid=5196267007"
     },
     {
@@ -1442,19 +1288,8 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-13T19:54:39+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8942392002?gh_jid=8942392002"
-    },
-    {
-      "company": "Anduril",
-      "title": "Materials Engineer, Design Allowables & Materials Data",
-      "location": "Costa Mesa, California, United States",
-      "work_mode": null,
-      "experience": "2+ yrs (Entry-level)",
-      "new_grad": false,
-      "posted_at": "2026-11-13T16:57:16+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5292823007?gh_jid=5292823007"
     },
     {
       "company": "InMobi",
@@ -1464,7 +1299,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-12T22:24:35+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8113314"
     },
     {
@@ -1475,7 +1310,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-12T19:59:08+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8937195002?gh_jid=8937195002"
     },
     {
@@ -1486,19 +1321,8 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-12T17:56:15+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8939698002?gh_jid=8939698002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "New Graduate Engineer, Aerospace Software (Starfall)",
-      "location": "Hawthorne, CA",
-      "work_mode": null,
-      "experience": "New Grad",
-      "new_grad": true,
-      "posted_at": "2026-11-12T17:56:08+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002"
     },
     {
       "company": "Rubrik",
@@ -1508,7 +1332,7 @@
       "experience": "0-1 yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-11T22:54:29+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://www.rubrik.com/company/careers/departments/job.8351288?gh_jid=8351288"
     },
     {
@@ -1519,7 +1343,7 @@
       "experience": "1-3 yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-11T22:47:23+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://www.rubrik.com/company/careers/departments/job.8351041?gh_jid=8351041"
     },
     {
@@ -1530,7 +1354,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-11T20:22:25.784+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/Continental/744000161161134"
     },
     {
@@ -1541,8 +1365,19 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-11T18:39:39.239+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000161145159"
+    },
+    {
+      "company": "Bosch",
+      "title": "Mechanical Product Engineer",
+      "location": "Owatonna, MN, United States",
+      "work_mode": "hybrid",
+      "experience": "Entry-level",
+      "new_grad": false,
+      "posted_at": "2026-11-11T18:04:03.784+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000161139063"
     },
     {
       "company": "SpaceX",
@@ -1552,19 +1387,8 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-11T02:09:13+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8934255002?gh_jid=8934255002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Materials Engineer, Metals (Starship)",
-      "location": "Hawthorne, CA",
-      "work_mode": null,
-      "experience": "2+ yrs (Entry-level)",
-      "new_grad": false,
-      "posted_at": "2026-11-11T00:06:28+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8935623002?gh_jid=8935623002"
     },
     {
       "company": "Western Digital",
@@ -1574,7 +1398,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-10T21:56:59.237+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000160976229"
     },
     {
@@ -1585,7 +1409,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-10T21:51:55.993+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000160973301"
     },
     {
@@ -1596,7 +1420,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-10T21:50:10.711+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000160974630"
     },
     {
@@ -1607,19 +1431,19 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-10T21:31:47.807+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000160972604"
     },
     {
       "company": "SpaceX",
       "title": "Server Hardware Systems Engineer (Starlink)",
-      "location": "Palo Alto, CA",
+      "location": "Hawthorne, CA",
       "work_mode": null,
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-11-10T21:08:50+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8934113002?gh_jid=8934113002"
+      "posted_at": "2026-11-10T21:08:43+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8934140002?gh_jid=8934140002"
     },
     {
       "company": "Anduril",
@@ -1629,7 +1453,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-11-10T20:51:37+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007"
     },
     {
@@ -1640,7 +1464,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-09T23:41:35+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5287568007?gh_jid=5287568007"
     },
     {
@@ -1651,8 +1475,19 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-09T22:43:14+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5290223007?gh_jid=5290223007"
+    },
+    {
+      "company": "Bosch",
+      "title": "Research Engineer - Robotics AI",
+      "location": "Sunnyvale, CA, United States",
+      "work_mode": "hybrid",
+      "experience": "Entry-level",
+      "new_grad": false,
+      "posted_at": "2026-11-09T18:09:33.625+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000160688669"
     },
     {
       "company": "Avery Dennison",
@@ -1662,7 +1497,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-11-09T16:52:10.275+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000160671572"
     },
     {
@@ -1673,7 +1508,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-09T15:53:32+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5287577007?gh_jid=5287577007"
     },
     {
@@ -1684,7 +1519,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-09T01:29:14+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8934567002?gh_jid=8934567002"
     },
     {
@@ -1695,7 +1530,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-09T01:18:42+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8934566002?gh_jid=8934566002"
     },
     {
@@ -1706,7 +1541,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-07T01:23:04+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8933985002?gh_jid=8933985002"
     },
     {
@@ -1717,7 +1552,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-06T21:27:50+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8933926002?gh_jid=8933926002"
     },
     {
@@ -1728,7 +1563,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-06T20:24:43+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8933642002?gh_jid=8933642002"
     },
     {
@@ -1739,7 +1574,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-06T15:51:25+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8926072002?gh_jid=8926072002"
     },
     {
@@ -1750,7 +1585,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-05T23:30:05+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8927289002?gh_jid=8927289002"
     },
     {
@@ -1761,7 +1596,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-11-05T19:10:39+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002"
     },
     {
@@ -1772,7 +1607,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-11-05T19:10:24+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8931507002?gh_jid=8931507002"
     },
     {
@@ -1783,8 +1618,30 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-05T15:34:29+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8931476002?gh_jid=8931476002"
+    },
+    {
+      "company": "Bosch",
+      "title": "Process Engineer in Image Processing and Vision Systems",
+      "location": "Charleston, SC, United States",
+      "work_mode": "onsite",
+      "experience": "Entry-level",
+      "new_grad": false,
+      "posted_at": "2026-11-05T13:25:19.586+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000159865300"
+    },
+    {
+      "company": "Bosch",
+      "title": "Process Engineer in Joining Technologies",
+      "location": "Charleston, SC, United States",
+      "work_mode": "onsite",
+      "experience": "Entry-level",
+      "new_grad": false,
+      "posted_at": "2026-11-05T13:23:01.905+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000159866589"
     },
     {
       "company": "SpaceX",
@@ -1794,7 +1651,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-05T02:58:59+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8931455002?gh_jid=8931455002"
     },
     {
@@ -1805,7 +1662,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-05T02:34:30+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8931410002?gh_jid=8931410002"
     },
     {
@@ -1816,7 +1673,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-11-05T01:42:30+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8930094002?gh_jid=8930094002"
     },
     {
@@ -1827,7 +1684,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-05T01:36:41+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8918317002?gh_jid=8918317002"
     },
     {
@@ -1838,7 +1695,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-04T22:47:44+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8921006002?gh_jid=8921006002"
     },
     {
@@ -1849,7 +1706,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-04T20:31:07+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8928728002?gh_jid=8928728002"
     },
     {
@@ -1860,7 +1717,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-04T20:16:44+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8928709002?gh_jid=8928709002"
     },
     {
@@ -1871,7 +1728,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-04T20:16:42+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8928696002?gh_jid=8928696002"
     },
     {
@@ -1882,7 +1739,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-03T23:18:34+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8929464002?gh_jid=8929464002"
     },
     {
@@ -1893,7 +1750,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-03T23:18:32+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8929143002?gh_jid=8929143002"
     },
     {
@@ -1904,7 +1761,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-03T22:32:39+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8925605002?gh_jid=8925605002"
     },
     {
@@ -1915,7 +1772,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-03T18:48:06+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8928919002?gh_jid=8928919002"
     },
     {
@@ -1926,7 +1783,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-03T18:22:57+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8927919002?gh_jid=8927919002"
     },
     {
@@ -1937,19 +1794,8 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-03T16:36:37+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8925479002?gh_jid=8925479002"
-    },
-    {
-      "company": "Anduril",
-      "title": "Materials Engineer, Rocket Motor Systems",
-      "location": "McHenry, Mississippi, United States",
-      "work_mode": null,
-      "experience": "2+ yrs (Entry-level)",
-      "new_grad": false,
-      "posted_at": "2026-11-03T15:13:42+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5282981007?gh_jid=5282981007"
     },
     {
       "company": "SpaceX",
@@ -1959,7 +1805,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-03T05:36:52+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8924818002?gh_jid=8924818002"
     },
     {
@@ -1970,7 +1816,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-03T05:36:50+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8924822002?gh_jid=8924822002"
     },
     {
@@ -1981,7 +1827,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-02T23:23:36+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8927627002?gh_jid=8927627002"
     },
     {
@@ -1992,7 +1838,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-02T22:11:21+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8917595002?gh_jid=8917595002"
     },
     {
@@ -2003,7 +1849,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-02T20:37:51+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710"
     },
     {
@@ -2014,7 +1860,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-11-02T18:47:29+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007"
     },
     {
@@ -2025,7 +1871,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-02T05:27:54.363+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.ashbyhq.com/plaid/8d8378cf-edf2-4c86-afcc-49df91ece2e4"
     },
     {
@@ -2036,19 +1882,8 @@
       "experience": "2-3 yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-11-02T00:43:25+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5281225007?gh_jid=5281225007"
-    },
-    {
-      "company": "Chime",
-      "title": "Software Engineer, Jade Awareness - AI Financial Partner",
-      "location": "San Francisco, CA, USA",
-      "work_mode": null,
-      "experience": "2+ yrs (Entry-level)",
-      "new_grad": false,
-      "posted_at": "2026-10-31T00:07:32+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/chime/jobs/8922481002?gh_jid=8922481002"
     },
     {
       "company": "Chime",
@@ -2058,7 +1893,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-31T00:06:33+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/chime/jobs/8868948002?gh_jid=8868948002"
     },
     {
@@ -2069,7 +1904,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-10-30T22:39:38.777+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.ashbyhq.com/handshake/c2cea12b-4dba-4782-ac2d-279c6865a4b7"
     },
     {
@@ -2080,7 +1915,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-30T16:57:33.174+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f"
     },
     {
@@ -2091,7 +1926,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-30T16:39:46+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8923946002?gh_jid=8923946002"
     },
     {
@@ -2102,7 +1937,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-10-28T21:47:56+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5270855007?gh_jid=5270855007"
     },
     {
@@ -2113,8 +1948,19 @@
       "experience": "0-2 yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-28T21:17:19+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://www.rubrik.com/company/careers/departments/job.8267709?gh_jid=8267709"
+    },
+    {
+      "company": "Bosch",
+      "title": "Associate/Envir. Health & Safety Engineer",
+      "location": "Roseville, CA, United States",
+      "work_mode": "onsite",
+      "experience": "Entry-level",
+      "new_grad": false,
+      "posted_at": "2026-10-28T19:13:13.442+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000158371579"
     },
     {
       "company": "SpaceX",
@@ -2124,7 +1970,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-28T16:21:19+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8922021002?gh_jid=8922021002"
     },
     {
@@ -2135,7 +1981,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-28T01:07:39+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8918376002?gh_jid=8918376002"
     },
     {
@@ -2146,7 +1992,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-27T23:28:17+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8920445002?gh_jid=8920445002"
     },
     {
@@ -2157,7 +2003,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-27T16:57:04+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8919699002?gh_jid=8919699002"
     },
     {
@@ -2168,7 +2014,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-26T19:44:14+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007"
     },
     {
@@ -2179,8 +2025,19 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-26T19:43:37+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5275462007?gh_jid=5275462007"
+    },
+    {
+      "company": "Bosch",
+      "title": "Quality Engineer",
+      "location": "Florence, KY, United States",
+      "work_mode": "onsite",
+      "experience": "Entry-level",
+      "new_grad": false,
+      "posted_at": "2026-10-26T13:46:54.465+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000157816810"
     },
     {
       "company": "SpaceX",
@@ -2190,7 +2047,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-26T02:32:51+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8915956002?gh_jid=8915956002"
     },
     {
@@ -2201,19 +2058,8 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-23T20:21:51+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8912649002?gh_jid=8912649002"
-    },
-    {
-      "company": "Databricks",
-      "title": "Associate Forward Deployed Engineer",
-      "location": "Mountain View, California",
-      "work_mode": null,
-      "experience": "2+ yrs (Entry-level)",
-      "new_grad": false,
-      "posted_at": "2026-10-23T15:19:31+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910846002"
     },
     {
       "company": "Palantir",
@@ -2223,7 +2069,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-10-22T21:34:28.169+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7"
     },
     {
@@ -2234,7 +2080,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-22T17:31:23+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8909193002?gh_jid=8909193002"
     },
     {
@@ -2245,19 +2091,19 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-22T16:15:46+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8852113002?gh_jid=8852113002"
     },
     {
       "company": "SpaceX",
       "title": "Software Engineer, Linux Kernel (Starlink)",
-      "location": "Bellevue, WA",
+      "location": "Palo Alto, CA",
       "work_mode": null,
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
-      "posted_at": "2026-10-22T16:15:44+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8852121002?gh_jid=8852121002"
+      "posted_at": "2026-10-22T16:15:42+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002"
     },
     {
       "company": "SpaceX",
@@ -2267,8 +2113,19 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-22T16:15:39+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8852118002?gh_jid=8852118002"
+    },
+    {
+      "company": "Databricks",
+      "title": "Associate Forward Deployed Engineer",
+      "location": "New York City, New York",
+      "work_mode": null,
+      "experience": "2+ yrs (Entry-level)",
+      "new_grad": false,
+      "posted_at": "2026-10-22T13:31:19+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907988002"
     },
     {
       "company": "Affirm",
@@ -2278,7 +2135,7 @@
       "experience": "Entry-level",
       "new_grad": false,
       "posted_at": "2026-10-21T21:16:19+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003"
     },
     {
@@ -2289,7 +2146,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-21T21:15:00+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8907194002?gh_jid=8907194002"
     },
     {
@@ -2300,7 +2157,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-21T20:01:29.02+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d"
     },
     {
@@ -2311,7 +2168,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-21T17:12:59+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8694609002?gh_jid=8694609002"
     },
     {
@@ -2322,8 +2179,19 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-21T07:23:06+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8304878"
+    },
+    {
+      "company": "ServiceNow",
+      "title": "Software Engineer - Federal",
+      "location": "Santa Clara, CALIFORNIA, United States",
+      "work_mode": "onsite",
+      "experience": "Entry-level",
+      "new_grad": false,
+      "posted_at": "2026-10-20T17:13:47.051+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000156619374"
     },
     {
       "company": "Anduril",
@@ -2333,7 +2201,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-20T15:24:50+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5267917007?gh_jid=5267917007"
     },
     {
@@ -2344,7 +2212,7 @@
       "experience": "New Grad",
       "new_grad": true,
       "posted_at": "2026-10-19T23:45:22.249+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac"
     },
     {
@@ -2355,7 +2223,7 @@
       "experience": "1+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-19T20:45:38+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://boards.greenhouse.io/spacex/jobs/8901004002?gh_jid=8901004002"
     },
     {
@@ -2366,7 +2234,7 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-19T19:15:39+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://stripe.com/jobs/search?gh_jid=8301253"
     },
     {
@@ -2377,382 +2245,514 @@
       "experience": "2+ yrs (Entry-level)",
       "new_grad": false,
       "posted_at": "2026-10-19T17:28:06.956+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
       "apply_url": "https://jobs.ashbyhq.com/notion/8c0bf773-e536-45c9-9a6c-8ee478148cc8"
     },
     {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bellevue, WA, United States",
-      "work_mode": null,
-      "experience": "6+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T12:47:20+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Software Engineer, X Core Product",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T09:05:29+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966716002?gh_jid=8966716002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Software Engineer, Safety",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T08:59:06+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002"
-    },
-    {
-      "company": "Exa",
-      "title": "GTM Systems Engineer",
-      "location": "San Francisco, California",
+      "company": "Bosch",
+      "title": "Mechanical Design Engineer (Automotive)",
+      "location": "Waltham, MA, United States",
       "work_mode": "onsite",
-      "experience": "All levels",
+      "experience": "Entry-level",
       "new_grad": false,
-      "posted_at": "2026-12-01T07:32:31.857+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.ashbyhq.com/exa/36daa8de-b491-4053-ace7-dfda7717fe55"
+      "posted_at": "2026-10-19T13:39:41.716+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000156323545"
     },
     {
-      "company": "Dropbox",
-      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-      "location": "Remote - US: Select locations",
-      "work_mode": "remote",
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-12-01T05:15:11+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Software Engineer, Voice and Media Infrastructure",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T04:44:33+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966458002?gh_jid=8966458002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Principal Software Engineer, X Chat",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "6+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T04:35:50+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966456002?gh_jid=8966456002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Lead Software Engineer, X Chat",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "8+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T04:31:26+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966454002?gh_jid=8966454002"
-    },
-    {
-      "company": "Zscaler",
-      "title": "Principal Machine Learning Engineer",
-      "location": "Bellevue, Washington, USA; Santa Clara, California, USA",
-      "work_mode": null,
-      "experience": "10+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T03:36:41+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5291928007"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Software Engineer, Kernels/CUDA (C++)",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T03:32:27+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946231002?gh_jid=8946231002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Software Engineer, Real-Time Storage",
-      "location": "Palo Alto, CA",
+      "company": "Verkada",
+      "title": "Senior Backend Engineer - Intercom",
+      "location": "San Mateo, CA United States",
       "work_mode": null,
       "experience": "7+ yrs",
       "new_grad": false,
-      "posted_at": "2026-12-01T03:31:39+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946235002?gh_jid=8946235002"
+      "posted_at": "2026-12-02T03:21:46+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313913007"
     },
     {
-      "company": "Zscaler",
-      "title": "Staff DevOps Engineer - Platform Engineering (AI Security)",
-      "location": "Remote - USA; Santa Clara, California, USA",
-      "work_mode": "remote",
-      "experience": "10+ yrs",
+      "company": "Verkada",
+      "title": "Senior Backend Engineer",
+      "location": "San Mateo, CA United States",
+      "work_mode": null,
+      "experience": "4+ yrs",
       "new_grad": false,
-      "posted_at": "2026-12-01T03:24:18+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5298629007"
+      "posted_at": "2026-12-02T03:20:53+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313912007"
     },
     {
-      "company": "Western Digital",
-      "title": "Senior Identity & Access Management (IAM) Engineer",
-      "location": "Irvine, CA, United States",
-      "work_mode": "hybrid",
+      "company": "Verkada",
+      "title": "Staff Frontend Engineer - Mapping & Spatial Platform",
+      "location": "San Mateo, CA United States",
+      "work_mode": null,
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T03:20:11+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313911007"
+    },
+    {
+      "company": "Verkada",
+      "title": "Staff Backend Engineer - Licensing & Revenue Platform",
+      "location": "San Mateo, CA United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T03:18:45+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313910007"
+    },
+    {
+      "company": "Verkada",
+      "title": "Senior Frontend Engineer - Web Platform",
+      "location": "San Mateo, CA United States",
+      "work_mode": null,
+      "experience": "4+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T03:17:56+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313909007"
+    },
+    {
+      "company": "Verkada",
+      "title": "Senior Frontend Engineer - Access Control",
+      "location": "San Mateo, CA United States",
+      "work_mode": null,
+      "experience": "7+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T03:16:42+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313908007"
+    },
+    {
+      "company": "Verkada",
+      "title": "Senior Backend Engineer - Device Platform",
+      "location": "San Mateo, CA United States",
+      "work_mode": null,
+      "experience": "6+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T03:15:19+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313907007"
+    },
+    {
+      "company": "Robinhood",
+      "title": "Senior Software Engineer, Developer Infrastructure -I5",
+      "location": "Menlo Park, CA",
+      "work_mode": null,
       "experience": "All levels",
       "new_grad": false,
-      "posted_at": "2026-12-01T02:34:36.048+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000164458499"
+      "posted_at": "2026-12-02T02:18:29+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8329091?gh_jid=8329091"
     },
     {
       "company": "SpaceX",
-      "title": "Power Systems Engineer, Data Center Infrastructure",
-      "location": "Memphis, TN",
+      "title": "Sr. Full Chip Physical Verification Engineer (Silicon)",
+      "location": "Irvine, CA",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T01:59:05+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967911002?gh_jid=8967911002"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Sr. Software Engineer, Ads Serving",
+      "location": "Palo Alto, CA",
       "work_mode": null,
       "experience": "5+ yrs",
       "new_grad": false,
-      "posted_at": "2026-12-01T01:58:36+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962583002?gh_jid=8962583002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Materials Engineer, Applications Engineering",
-      "location": "Hawthorne, CA",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T01:27:03+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966321002?gh_jid=8966321002"
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "San Francisco, CA, United States",
-      "work_mode": null,
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T00:43:43+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Human Data Engineer",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "4+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T00:27:32+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946162002?gh_jid=8946162002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "IT Systems Engineer",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T00:18:52+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946218002?gh_jid=8946218002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Software Engineer, Network Software & Services",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T00:18:48+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946101002?gh_jid=8946101002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Infrastructure Security Engineer, Bare Metal & Platform",
-      "location": "Seattle, WA",
-      "work_mode": null,
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T00:16:59+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Wireless Firmware Engineer (Starlink Mobile)",
-      "location": "Redmond, WA",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-12-01T00:03:28+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8965864002?gh_jid=8965864002"
+      "posted_at": "2026-12-02T01:53:44+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967960002?gh_jid=8967960002"
     },
     {
       "company": "Anduril",
-      "title": "Lead Thermal Engineer, Hypersonics",
+      "title": "Product Quality Engineer - Barracuda",
+      "location": "Santa Ana, California, United States",
+      "work_mode": null,
+      "experience": "4+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T01:44:36+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5271320007?gh_jid=5271320007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Senior Supplier Quality Engineer - Barracuda",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-02T01:44:17+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5280007007?gh_jid=5280007007"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Sr. GNC Software Engineer (Starship)",
+      "location": "Starbase, TX",
+      "work_mode": null,
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T01:41:24+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967954002?gh_jid=8967954002"
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Solution Engineer",
+      "location": "US-MA-Boston",
+      "work_mode": "hybrid",
+      "experience": "7+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-02T00:05:31.209+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/a5e82d44-7509-4e1b-a651-ea0934b82a82"
+    },
+    {
+      "company": "Discord",
+      "title": "Senior Developer Advocate, Gaming Advertising",
+      "location": "San Francisco Bay Area",
+      "work_mode": null,
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T23:36:37+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8953922002"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Lead Hardware Development Engineer (Starlink)",
+      "location": "Bastrop, TX",
+      "work_mode": null,
+      "experience": "6+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T22:44:26+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8961328002?gh_jid=8961328002"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Sr. Ground Software Engineer, LabVIEW (Falcon & Dragon)",
+      "location": "Hawthorne, CA",
+      "work_mode": null,
+      "experience": "7+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T21:46:17+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8967743002?gh_jid=8967743002"
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Staff Product Security Engineer",
+      "location": "United States",
+      "work_mode": null,
+      "experience": "12+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T21:41:09+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002"
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Software Engineer- Openflow",
+      "location": "US-CA-Menlo Park",
+      "work_mode": null,
+      "experience": "7+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T21:40:25.696+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc"
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Development Engineer 3",
+      "location": "Remote - US",
+      "work_mode": "remote",
+      "experience": "4+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T21:02:29+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405803"
+    },
+    {
+      "company": "Twilio",
+      "title": "Machine Learning Engineer 4",
+      "location": "Remote - US",
+      "work_mode": "remote",
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T21:01:36+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405831"
+    },
+    {
+      "company": "CodeRabbit",
+      "title": "Forward Deployed Engineer",
+      "location": "San Francisco",
+      "work_mode": "hybrid",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T20:50:22.999+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/coderabbit/b085e245-77be-46d5-a16d-8654d11aeaa8"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Flight Software Engineer (Starlink Mobile)",
+      "location": "Redmond, WA",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T20:25:54+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002"
+    },
+    {
+      "company": "Adyen",
+      "title": "Senior Software Engineer (Java) - Credit Card Payments",
+      "location": "Chicago",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T19:15:45+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8430913"
+    },
+    {
+      "company": "Spotify",
+      "title": "Security Engineer - Incident Management",
+      "location": "New York, NY",
+      "work_mode": "remote",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T19:13:21.718+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86"
+    },
+    {
+      "company": "Smartsheet",
+      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "location": "-REMOTE, USA-",
+      "work_mode": "remote",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T19:12:53+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8434679"
+    },
+    {
+      "company": "ClickHouse",
+      "title": "Senior Software Engineer - Cloud Operator",
+      "location": "United States",
+      "work_mode": "remote",
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T19:04:18.502+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6"
+    },
+    {
+      "company": "Anduril",
+      "title": "Mission Systems Software Engineer",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "3+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T18:58:52+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Mission Systems Firmware Engineer",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T18:57:59+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Senior Mission Systems Firmware Engineer",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T18:55:35+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313364007?gh_jid=5313364007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Senior Mission Systems Software Engineer",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T18:53:36+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313361007?gh_jid=5313361007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Staff Mission Systems Software Engineer",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "12+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T18:52:16+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313358007?gh_jid=5313358007"
+    },
+    {
+      "company": "SpaceX",
+      "title": "Sr. Embedded Software Engineer (Starlink)",
+      "location": "Hawthorne, CA",
+      "work_mode": null,
+      "experience": "7+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T18:07:27+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8960745002?gh_jid=8960745002"
+    },
+    {
+      "company": "Anduril",
+      "title": "System Integration & Test Engineer, Radar Systems",
+      "location": "Fort Collins, Colorado, United States",
+      "work_mode": null,
+      "experience": "5+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T18:07:11+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5313278007?gh_jid=5313278007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Senior Fuel Systems Engineer, Missiles",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:44:35+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311792007?gh_jid=5311792007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Principal Fuel Systems Engineer, Missiles",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "12+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:44:32+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311856007?gh_jid=5311856007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Fuel Systems Engineer, Missiles",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:44:28+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Senior Fuel Systems Engineer, Aircraft",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:43:38+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311801007?gh_jid=5311801007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Principal Fuel Systems Engineer, Aircraft",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "12+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:43:36+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311848007?gh_jid=5311848007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Fuel Systems Engineer, Aircraft",
+      "location": "Costa Mesa, California, United States",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:43:32+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Senior RF Engineer",
+      "location": "Broomfield, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:30:00+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312991007?gh_jid=5312991007"
+    },
+    {
+      "company": "Anduril",
+      "title": "RF Engineer",
+      "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+      "work_mode": null,
+      "experience": "4+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:29:04+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Staff Forward Deployed Engineer, Life Sciences",
+      "location": "San Francisco, CA | New York City, NY",
+      "work_mode": null,
+      "experience": "All levels",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:21:43+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008"
+    },
+    {
+      "company": "Anduril",
+      "title": "Staff Engineer, Radar Systems",
+      "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+      "work_mode": null,
+      "experience": "8+ yrs",
+      "new_grad": false,
+      "posted_at": "2026-12-01T17:19:38+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312971007?gh_jid=5312971007"
+    },
+    {
+      "company": "Anduril",
+      "title": "Chief Engineer, Radar Systems",
       "location": "Costa Mesa, California, United States",
       "work_mode": null,
       "experience": "10+ yrs",
       "new_grad": false,
-      "posted_at": "2026-11-30T23:48:29+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312363007?gh_jid=5312363007"
-    },
-    {
-      "company": "Stripe",
-      "title": "Analytics Engineer",
-      "location": "New York or San Francisco",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T23:42:46+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8430938"
-    },
-    {
-      "company": "Anduril",
-      "title": "Senior PCB Design Engineer - Intelligence Systems",
-      "location": "Reston, Virginia, United States",
-      "work_mode": null,
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T23:41:00+00:00",
-      "last_verified_at": "2026-12-02T12:07:00.66+00:00",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5298564007?gh_jid=5298564007"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Manager, Supercomputer Site Reliability Engineering",
-      "location": "Memphis, TN",
-      "work_mode": null,
-      "experience": "10+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T23:37:10+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962640002?gh_jid=8962640002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Mobile Android Engineer",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-11-30T23:09:09+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Mobile iOS Engineer",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-11-30T22:59:21+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Sr. Infrastructure Engineer (Starlink)",
-      "location": "Redmond, WA",
-      "work_mode": null,
-      "experience": "7+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T22:28:46+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8966191002?gh_jid=8966191002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Security Engineer, GRC Federal Frameworks",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T21:42:50+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Security Engineer, GRC Fintech & Financial Services",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T21:37:32+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946179002?gh_jid=8946179002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Security Engineer, GRC Frameworks & AI Governance",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "5+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T21:33:48+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946181002?gh_jid=8946181002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Security Engineer, Kubernetes",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "All levels",
-      "new_grad": false,
-      "posted_at": "2026-11-30T21:25:13+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Software Engineer, Platform Security",
-      "location": "Palo Alto, CA",
-      "work_mode": null,
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T21:21:27+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8946195002?gh_jid=8946195002"
-    },
-    {
-      "company": "SpaceX",
-      "title": "Site Reliability Engineer (Hardware)",
-      "location": "Memphis, TN",
-      "work_mode": null,
-      "experience": "3+ yrs",
-      "new_grad": false,
-      "posted_at": "2026-11-30T21:03:08+00:00",
-      "last_verified_at": "2026-12-02T12:58:52.917+00:00",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962668002?gh_jid=8962668002"
+      "posted_at": "2026-12-01T17:13:29+00:00",
+      "last_verified_at": "2026-12-03T04:07:00.32+00:00",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5312958007?gh_jid=5312958007"
     }
   ]
 }
